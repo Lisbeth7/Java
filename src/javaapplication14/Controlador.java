@@ -50,5 +50,7 @@ public class Controlador {
         for (Trabajador t : lista) {
             t.verDatos();
         }
+        
+         System.out.println("Lisbeth");
     }
 }
